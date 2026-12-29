@@ -1,0 +1,25 @@
+[github]
+repo = "huami1314/Facet"
+
+[source]
+name = "Facet Source"
+subtitle = "Facet 自动源"
+description = "Facet - iOS 状态栏、钱包卡面自定义工具，自动同步 GitHub Release"
+icon_url = "https://raw.githubusercontent.com/huami1314/Facet/main/Assets.xcassets/AppIcon.appiconset/icon_1024.png"
+website = "https://github.com/huami1314/Facet"
+tint_color = "#8855FF"
+
+[app]
+name = "Facet"
+bundle_identifier = "com.huami1314.Facet"
+developer_name = "huami1314"
+subtitle = "System customization"
+description = "Wallet card art, status bar & system customization."
+icon_url = "https://raw.githubusercontent.com/huami1314/Facet/main/Assets.xcassets/AppIcon.appiconset/icon_1024.png"
+category = "utilities"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "\\.ipa$"
