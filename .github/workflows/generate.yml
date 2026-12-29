@@ -23,7 +23,7 @@ jobs:
         run: pip install altgen
 
       - name: Generate apps.json
-        run: altgen -c facet.toml -o apps.json
+        run: altgen -c facet.toml -o apps.json --token ${{ secrets.GH_TOKEN }}
 
       - name: Commit & Push
         run: |
